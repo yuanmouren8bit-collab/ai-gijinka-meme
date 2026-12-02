@@ -1,5 +1,6 @@
 ---
 name: ai-gijinka-meme
+license: MIT
 description: "根据AI娘化角色、品牌Logo萌宠、参考表情包及用户的个性化创意，进行角色设计、表情包生成、素材溯源与衍生创作。"
 metadata:
   description_zh: "AI娘化与Logo萌宠表情包创作技能"
